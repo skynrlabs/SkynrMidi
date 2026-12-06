@@ -17,11 +17,22 @@
 
 $10.99 on the [Microsoft Store](https://apps.microsoft.com/search?query=Skynr%20MIDI): signed by Microsoft, installs in one click and updates itself. Prefer a regular installer, or on a Mac? Get it for the same $10.99 from [skynrlabs.com](https://skynrlabs.com/midi/) (Windows, Mac and Linux). Want both apps? [Skynr Master and Skynr MIDI together](https://itch.io/s/224163/skynr-labs-audio-toolkit-bundle-skynr-midi-skynr-master) are $17.99.
 
-🎧 **Try it free first.** The free demo is on [skynrlabs.com](https://skynrlabs.com/midi/) for Windows, Mac and Linux, and as the free trial on the [Microsoft Store](https://apps.microsoft.com/search?query=Skynr%20MIDI). Converting, every setting and the preview work in full. Saved MIDI stops at 1:00, it converts up to 3 stems at a time, and the all-stems file is in the full version.
+🎧 **Try it free first.** The free demo is on [skynrlabs.com](https://skynrlabs.com/midi/) for Windows, Mac and Linux, and as the free trial on the [Microsoft Store](https://apps.microsoft.com/search?query=Skynr%20MIDI). Converting, every setting and the preview work in full. Saved MIDI stops at 1:00, it converts up to 3 stems at a time, and the all-stems file, chord chart and score are in the full version.
 
 ![Skynr MIDI screenshot](docs/screenshot.png)
 
 **More:** [skynrlabs.com/midi](https://skynrlabs.com/midi/) &nbsp;·&nbsp; [Blog](https://skynrlabs.com/blog/) &nbsp;·&nbsp; [Support and FAQ](https://skynrlabs.com/support/) &nbsp;·&nbsp; [Contact](https://skynrlabs.com/contact/?app=midi)
+
+---
+
+## 🆕 New in 2.2.0
+
+- 👻 **Ghost notes**: quiet snare hits come through as soft notes, so grooves keep their feel
+- 🎷 **Swing**: **Detect** finds shuffle and swing, and the swung grids (*1/8 note, swung*, *1/16 note, swung*) keep the off-beats on the swung spot
+- 📄 **Chord chart and sheet music**: save a bar-by-bar chord chart and a MusicXML score for MuseScore, Sibelius or Dorico
+- 🖱️ **Drag to your DAW**: drag a stem's **MIDI** button straight onto its track, or **Drag all stems** to bring in the whole song at once
+- 🎹 **Note names that match your DAW**: call middle C C3, C4 or C5 in Settings, like Ableton, Reaper or FL Studio
+- ✨ **A cleaner preview**: drum names light up as they hit, the piano roll fits smaller laptop screens and opens on the first 8 bars, and Help explains every setting
 
 ---
 
@@ -45,20 +56,23 @@ Skynr MIDI is the bridge: audio in, MIDI out, with a preview so you can hear the
 
 ## ✨ Features
 
-- 🥁 **Full drum kit detection**: kick, snare, closed and open hi-hat, high/mid/low toms, crash and ride; snares drenched in reverb are still snares, and a kick's beater click isn't mistaken for one
+- 🥁 **Full drum kit detection**: kick, snare, closed and open hi-hat, high/mid/low toms, crash and ride, plus quiet ghost notes on the snare; snares drenched in reverb are still snares, and a kick's beater click isn't mistaken for one
 - 🎸 **Melodic stems**: bass and vocal lines as single notes, guitar, keys and synths as chords
 - 🎤 **Natural vocals and bass**: corrects a voice that sits a little sharp or flat, holds notes through vibrato, and keeps slides as two notes instead of a run of short ones
 - 🏷️ **Knows your stems**: Suno's stem names (Vocals, Backing Vocals, Drums, Percussion, Bass, Guitar, Keyboard, Strings, Brass, Woodwinds, Synth, FX) and producer names (808, Lead, Pluck...) pick the right type and a matching instrument sound in your DAW
-- ⏱️ **Tempo detection**: measures the song's real BPM, to the hundredth, from the drums (or the bass), so the MIDI stays on your DAW grid to the last bar
-- ▶️ **Preview before saving**: play any stem from its row with built-in sounds and watch its notes on a piano roll, with the original stem mixed in to check the timing; change a setting while it plays and you hear the new notes from the same spot
+- ⏱️ **Tempo and swing detection**: measures the song's real BPM, to the hundredth, from the drums (or the bass), and finds swing, so the MIDI stays on your DAW grid to the last bar
+- ▶️ **Preview before saving**: play any stem from its row with built-in sounds and watch its notes on a piano roll (or drum lanes that light up as each drum hits), with the original stem mixed in to check the timing; change a setting while it plays and you hear the new notes from the same spot
 - 🎚️ **Humanize**: small timing and velocity changes so parts feel played, not programmed
 - 🗺️ **Drum maps**: General MIDI (MT Power Drumkit, EZdrummer, Addictive Drums, Superior Drummer), pads in order (FL Studio FPC, Ableton Drum Rack, MPC) or your own custom notes
 - 🎛️ **Per-stem settings**: sensitivity, humanize and drums for each stem, with Apply to all
-- 📐 **Snap to grid**: keep the original feel or lock notes to 1/8, 1/16 or triplets
+- 📐 **Snap to grid**: keep the original feel or lock notes to 1/8, 1/16, triplets or a swung grid
 - 🎼 **Time signature**: 4/4, 3/4, 6/8, 7/8 and more, so the bar lines land in the right place in your DAW
 - 🔑 **Key detection and snap to key**: finds the song's key and pulls stray out-of-key notes into it, which fixes many wrong notes in one go, while notes the song really plays (a borrowed chord, a blue note) stay as they are
 - 🎹 **Chord names**: chord stems carry their chords (C, Am, G7...) as markers along your DAW's timeline
 - 🗂️ **One file for the whole song**: every stem on its own named track, with its own instrument, in `<song> - all stems.mid`
+- 🖱️ **Drag straight into your DAW**: drag a stem's **MIDI** button onto its track, or **Drag all stems** for the whole song
+- 📄 **Chord chart and score**: `<song> - chords.txt`, bar by bar, and `<song> - score.musicxml` for MuseScore, Sibelius or Dorico
+- 🎹 **Your DAW's note names**: middle C as C3, C4 or C5, so the names match what your DAW shows
 - 🧠 **Remembers your settings**: the next Drums, Bass or Vocals stem you add starts with the settings you used last time
 - 📦 **Drag and drop**: drop stems or a whole folder onto the window and convert them in one go
 - ✅ **Always know where you stand**: each stem shows when it's saved, and says *changed · convert again* if you tweak it afterwards
@@ -69,8 +83,8 @@ Skynr MIDI is the bridge: audio in, MIDI out, with a preview so you can hear the
 ## 📸 Screenshots
 
 <table>
-<tr><td width="50%"><img src="docs/shot-stems.png" alt="A whole folder of stems, each with its type"><br><sub>A whole folder of stems, each with its type</sub></td><td width="50%"><img src="docs/shot-vocal.png" alt="Vocals cleaned up into the notes that were sung"><br><sub>Vocals cleaned up into the notes that were sung</sub></td></tr>
-<tr><td width="50%"><img src="docs/shot-chords.png" alt="Chords with names, ready for your DAW"><br><sub>Chords with names, ready for your DAW</sub></td><td width="50%"><img src="docs/shot-drum-maps.png" alt="Drum maps for your drum plugin"><br><sub>Drum maps for your drum plugin</sub></td></tr>
+<tr><td width="50%"><img src="docs/shot-drums.png" alt="Drum lanes that light up as each drum hits"><br><sub>Every drum on its own lane, lighting up as it hits</sub></td><td width="50%"><img src="docs/shot-drag.png" alt="Converted stems with MIDI buttons to drag into a DAW"><br><sub>Converted: drag each stem's MIDI into your DAW</sub></td></tr>
+<tr><td width="50%"><img src="docs/shot-vocal.png" alt="A vocal melody on the piano roll"><br><sub>Vocals as the notes that were sung</sub></td><td width="50%"><img src="docs/shot-settings.png" alt="Settings for the chord chart, score and drum maps"><br><sub>Chord chart, score and drum maps</sub></td></tr>
 </table>
 
 ---
@@ -104,7 +118,11 @@ The Mac app is signed and notarized by Apple, so it opens without a security war
 
 ### Linux
 
-Download the `.deb` (Ubuntu, Debian, Mint and the like) or the `.AppImage` (any distribution) from [skynrlabs.com](https://skynrlabs.com/midi/). Install the `.deb` with your software installer or `sudo apt install ./skynr-midi_*.deb`; or make the AppImage executable (`chmod +x Skynr*MIDI*.AppImage`) and run it.
+Download the file for your system from [skynrlabs.com](https://skynrlabs.com/midi/):
+
+- **Ubuntu, Debian, Mint:** the `.deb`. Open it with your software installer, or run `sudo apt install ./Skynr*MIDI*.deb`.
+- **Fedora, openSUSE:** the `.rpm`. Run `sudo dnf install ./Skynr*MIDI*.rpm`.
+- **Any distribution:** the `.AppImage`. Run `chmod +x Skynr*MIDI*.AppImage`, then open it.
 
 ---
 
@@ -113,16 +131,17 @@ Download the `.deb` (Ubuntu, Debian, Mint and the like) or the `.AppImage` (any 
 Everything happens on the **Convert** page, top to bottom:
 
 1. **Drop your stems** (or a whole folder of them) onto the window, or click **Add stems...** (WAV, MP3, FLAC, AIFF, OGG or M4A). Each stem gets its own row. Its type is read from the file name (see [Stem names](#-stem-names)); change it in the row if needed.
-2. **Song:** click **Detect** to measure the song's tempo (from the drums, or the bass if there are no drums) and find its key, or type the BPM. Tempo, **Snap to grid**, **Time signature** and **Key** are shared by every stem, because it's one song. Get the tempo right: it decides which beat each note lands on. Set **Key** to **Detected key** (or pick the key) to pull out-of-key notes into it; drums are never changed.
-3. **Click a stem** to see its own settings on the right: **Sensitivity**, **Humanize** and, for drum stems, which drums to write and the drum map. **Apply to all stems** copies them to the rest.
+2. **Song:** click **Detect** to measure the song's tempo (from the drums, or the bass if there are no drums) and find its key, or type the BPM. Tempo, **Snap to grid**, **Time signature** and **Key** are shared by every stem, because it's one song. Get the tempo right: it decides which beat each note lands on. If Detect finds swing, pick *1/8 note, swung* or *1/16 note, swung* so snapping keeps the shuffle. Set **Key** to **Detected key** (or pick the key) to pull out-of-key notes into it; drums are never changed.
+3. **Click a stem** to see its own settings on the right: **Sensitivity**, **Humanize** and, for drum stems, which drums to write (including **Ghost notes**) and the drum map. **Apply to all stems** copies them to the rest.
 4. Click **Play** on a stem's row to hear it with built-in sounds; the button turns into **Stop** while it plays, and the notes found show on the right (a piano roll, or one lane per drum, with the chord names along the top). Tick **Mix in the original** (on the Notes found card) to check the timing against the real audio. Change a setting while it plays and Skynr MIDI finds the notes again in the background and carries on from the same spot; the card shows *Updating…*, then *Updated*. While a stem plays, the other rows stay put so the settings on screen always match what you hear; press **Play** on another stem to switch to it.
 5. Click **Convert … to MIDI** (it says how many stems). Each row shows when its file is saved as `<name> - <type>.mid`. Change a setting afterwards and the row says **changed · convert again**, so you never drag an out-of-date file into your DAW.
+6. **Drag the MIDI into your DAW:** drag a stem's **MIDI** button straight onto its track at bar 1, or **Drag all stems** (in the bar at the bottom) to bring in `<song> - all stems.mid` with every stem on its own track.
 
 **History** lists everything Detect, Play and Convert did; **Show file** finds a saved file.
 
-**Settings** holds where files are saved (next to each stem by default), whether the folder opens when converting finishes, whether to also save the whole song in one file and to write chord names, the drum note numbers (see [Drum Maps](#-drum-maps)), and **Reset everything to defaults** (which also forgets the settings remembered for each kind of stem).
+**Settings** holds where files are saved (next to each stem by default), whether the folder opens when converting finishes, whether to also save the whole song in one file, a chord chart and a score, whether to write chord names, the drum note numbers (see [Drum Maps](#-drum-maps)), what middle C is called (**Note names**: C3, C4 or C5), and **Reset everything to defaults** (which also forgets the settings remembered for each kind of stem).
 
-Then set your DAW project to the same tempo and drag each `.mid` onto its instrument track at bar 1, or drag in `<song> - all stems.mid` to get every stem on its own track at once. The song name comes from what the stems' names have in common (`Midnight Drive (Vocals).wav`...) or else their folder.
+Then set your DAW project to the same tempo and drag the MIDI in (step 6). The files are also in the folder (**Open folder**) if you'd rather drag them from there. The song name comes from what the stems' names have in common (`Midnight Drive (Vocals).wav`...) or else their folder.
 
 | Stem type | What you get |
 |---|---|
@@ -187,7 +206,7 @@ Change a stem's type by hand and it gets that type's usual sound.
 
 **General MIDI** works with MT Power Drumkit 2, EZdrummer, Addictive Drums, Superior Drummer, Steven Slate Drums and most drum plugins. **Pads in order** is for pad samplers: load your sounds onto the pads in the order above. Choose **Custom** to type any note, and your map is remembered for next time.
 
-Some DAWs name octaves differently, so the same kick note can show as C1 or C2. It's only a label; the note number is the same.
+DAWs name octaves differently, so the same kick note can show as C1 or C2. It's only a label; the note number is the same. Set **Note names** in Settings (middle C as C3, C4 or C5) and Skynr MIDI uses the same names as your DAW.
 
 ---
 
@@ -205,7 +224,7 @@ Split stems always carry a little of the other instruments, so expect a bit more
 
 ## 💡 Tips
 
-- Automatic transcription is a starting point, not a finished part. Expect to fix some notes, especially toms, ghost notes and busy strumming.
+- Automatic transcription is a starting point, not a finished part. Expect to fix some notes, especially toms and busy strumming.
 - Cleaner stems give better results. Bleed from other instruments means extra notes.
 - AI-generated songs often play at a slightly different tempo than the prompt asked for. Use **Detect** rather than trusting the prompt.
 - Crash and Ride start unticked because cymbals can bring back metallic sounds. Turn them on if your stem has clear cymbals.
